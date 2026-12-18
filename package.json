@@ -20,5 +20,8 @@
   },
   "devDependencies": {
     "@types/forge-viewer": "^7.48.0"
+  },
+  "overrides": {
+    "on-headers": "^1.1.0"
   }
 }
